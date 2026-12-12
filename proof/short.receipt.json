@@ -1,0 +1,113 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "59195c9c8f79e4b4bf1a627a8a8bffb719daf88cdacb3bccaf468f05c5ab5c48",
+    "stateRoot": "sha256-1db5e4a3719804968a39402c281e90b4292f8ac7682c5077b24ee3072811da0e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_e0fa59bea8114a13b8403269",
+    "createdAt": "2026-12-12T13:38:39.097Z",
+    "imageId": "survey",
+    "byteSha256": "59195c9c8f79e4b4bf1a627a8a8bffb719daf88cdacb3bccaf468f05c5ab5c48",
+    "stateRoot": "sha256-1db5e4a3719804968a39402c281e90b4292f8ac7682c5077b24ee3072811da0e",
+    "query": "wildflower survey",
+    "match": "all",
+    "hitCount": 2,
+    "durationMs": 1,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-1db5e4a3719804968a39402c281e90b4292f8ac7682c5077b24ee3072811da0e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 2,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "wildflower",
+              "phrase": false
+            },
+            {
+              "text": "survey",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-0e8dc95fdb65119490c3dc4e48412748ddb599364ff516c7894af202f690df50",
+      "hits": [
+        {
+          "objectId": "sha256-3016a0dbe96ef5cabe1631832a4007910abd778946606e3a13f15f06452507c2",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-36776cf506fbffdf8f160e4fb4c7f0488a0368a7a8e0e22da914f3aa0cc07599",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-03a158dcbbe927aaa4cea56d949a10d55a86b9b093db20f773df37bd1ab18b6b"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-1db5e4a3719804968a39402c281e90b4292f8ac7682c5077b24ee3072811da0e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-0e8dc95fdb65119490c3dc4e48412748ddb599364ff516c7894af202f690df50",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-3016a0dbe96ef5cabe1631832a4007910abd778946606e3a13f15f06452507c2",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-36776cf506fbffdf8f160e4fb4c7f0488a0368a7a8e0e22da914f3aa0cc07599",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-40ac12b510725f761f042ab40a3518f8f7dd1f65608c1bdc9da6ef25157e39ea"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-3016a0dbe96ef5cabe1631832a4007910abd778946606e3a13f15f06452507c2",
+        "start": 0,
+        "end": 396
+      },
+      {
+        "objectId": "sha256-36776cf506fbffdf8f160e4fb4c7f0488a0368a7a8e0e22da914f3aa0cc07599",
+        "start": 0,
+        "end": 281
+      }
+    ]
+  }
+}

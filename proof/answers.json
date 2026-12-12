@@ -1,0 +1,198 @@
+{
+  "stale": {
+    "status": "abstain",
+    "reason": "edition"
+  },
+  "spring": {
+    "status": "answered",
+    "edition": "spring",
+    "target": [
+      2,
+      5
+    ],
+    "after": 0,
+    "wins": 24,
+    "paths": 90,
+    "chance": "4/15",
+    "pass": false,
+    "policy": [
+      {
+        "seen": [],
+        "paths": 90,
+        "wins": 24,
+        "picks": [
+          "poppy"
+        ]
+      }
+    ]
+  },
+  "summer": {
+    "status": "answered",
+    "edition": "summer",
+    "target": [
+      2,
+      5
+    ],
+    "after": 2,
+    "wins": 38,
+    "paths": 90,
+    "chance": "19/45",
+    "pass": true,
+    "policy": [
+      {
+        "seen": [
+          "fern",
+          "fern"
+        ],
+        "paths": 12,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "fern",
+          "iris"
+        ],
+        "paths": 12,
+        "wins": 12,
+        "picks": [
+          "poppy"
+        ]
+      },
+      {
+        "seen": [
+          "fern",
+          "poppy"
+        ],
+        "paths": 4,
+        "wins": 4,
+        "picks": [
+          "iris"
+        ]
+      },
+      {
+        "seen": [
+          "fern",
+          "blank"
+        ],
+        "paths": 8,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "iris",
+          "fern"
+        ],
+        "paths": 12,
+        "wins": 12,
+        "picks": [
+          "poppy"
+        ]
+      },
+      {
+        "seen": [
+          "iris",
+          "iris"
+        ],
+        "paths": 6,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "iris",
+          "poppy"
+        ],
+        "paths": 3,
+        "wins": 3,
+        "picks": [
+          "fern"
+        ]
+      },
+      {
+        "seen": [
+          "iris",
+          "blank"
+        ],
+        "paths": 6,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "poppy",
+          "fern"
+        ],
+        "paths": 4,
+        "wins": 4,
+        "picks": [
+          "iris"
+        ]
+      },
+      {
+        "seen": [
+          "poppy",
+          "iris"
+        ],
+        "paths": 3,
+        "wins": 3,
+        "picks": [
+          "fern"
+        ]
+      },
+      {
+        "seen": [
+          "poppy",
+          "blank"
+        ],
+        "paths": 2,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "blank",
+          "fern"
+        ],
+        "paths": 8,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "blank",
+          "iris"
+        ],
+        "paths": 6,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "blank",
+          "poppy"
+        ],
+        "paths": 2,
+        "wins": 0,
+        "picks": []
+      },
+      {
+        "seen": [
+          "blank",
+          "blank"
+        ],
+        "paths": 2,
+        "wins": 0,
+        "picks": []
+      }
+    ]
+  },
+  "short": {
+    "status": "abstain",
+    "reason": "missing",
+    "missing": [
+      "goal"
+    ]
+  }
+}
